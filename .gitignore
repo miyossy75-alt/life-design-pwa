@@ -1,0 +1,17 @@
+# Never commit personal settings, backups, reviews, financial records, or secrets.
+*.json
+*.jsonl
+*.csv
+*.tsv
+*.xlsx
+*.zip
+*.log
+.env*
+personal/
+private/
+backups/
+reviews/
+work/
+node_modules/
+.DS_Store
+Thumbs.db
